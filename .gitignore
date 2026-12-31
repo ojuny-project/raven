@@ -18,6 +18,7 @@ Testing/
 __pycache__/
 *.pyc
 build*/
+!ci/build/
 components/
 *.o
 *.a
